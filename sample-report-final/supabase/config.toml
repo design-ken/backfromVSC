@@ -1,0 +1,10 @@
+project_id = "fczxqxzkvfxwdnicbykr"
+
+[functions.send-otp]
+verify_jwt = false
+
+[functions.verify-otp]
+verify_jwt = false
+
+[functions.suggest-problem-statement]
+verify_jwt = false

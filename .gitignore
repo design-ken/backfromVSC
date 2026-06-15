@@ -1,0 +1,15 @@
+# Large files that exceed GitHub's 100 MB limit
+# These should be added via Git LFS or external storage
+CMB/competition-benchmarking-listing-v01.zip
+CMB/competition-benchmarking-listing-v02.zip
+V1\ Project/ODPPs.zip
+
+# OS files
+.DS_Store
+*.swp
+*.swo
+*~
+
+# Node modules (too large)
+node_modules/
+.next/

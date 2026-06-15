@@ -1,0 +1,864 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Sample Report Download — Ken Research</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600&family=Noto+Serif:wght@400&display=swap" rel="stylesheet" />
+  <style>
+    *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+
+    body {
+      font-family: 'DM Sans', sans-serif;
+      background-color: rgb(254,252,252);
+      min-height: 100vh;
+      display: flex;
+      flex-direction: column;
+    }
+
+    /* ── HEADER ─────────────────────────────────────────────── */
+    .header {
+      width: 100%;
+      height: 50px;
+      background: #fff;
+      border-bottom: 1px solid rgb(217,213,209);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      flex-shrink: 0;
+    }
+    .logo {
+      display: flex;
+      align-items: center;
+      gap: 9px;
+      text-decoration: none;
+    }
+    .logo-icon {
+      width: 26px; height: 26px;
+      background: #b01f24;
+      border-radius: 4px;
+      display: flex; align-items: center; justify-content: center;
+      flex-shrink: 0;
+    }
+    .logo-icon svg { display: block; }
+    .logo-divider {
+      width: 1px; height: 18px;
+      background: rgb(217,213,209);
+      flex-shrink: 0;
+    }
+    .logo-text {
+      font-family: 'DM Sans', sans-serif;
+      font-weight: 700;
+      font-size: 13px;
+      letter-spacing: 0.9px;
+      color: #000;
+    }
+
+    /* ── MAIN ───────────────────────────────────────────────── */
+    main {
+      flex: 1;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      padding: 40px 16px;
+    }
+
+    /* ── CARD ───────────────────────────────────────────────── */
+    .card {
+      width: 565px;
+      max-width: 100%;
+      background: #fff;
+      border: 1px solid rgb(217,213,209);
+      border-radius: 12px;
+      padding: 28px 25px 16px;
+      display: flex;
+      flex-direction: column;
+      gap: 20px;
+      box-shadow: inset 0 1px 2px rgba(0,0,0,.06), 0 1px 33px rgba(0,0,0,.10);
+    }
+
+    /* ── CARD HEADER ────────────────────────────────────────── */
+    .card-header {
+      display: flex;
+      flex-direction: column;
+      gap: 8px;
+      padding-bottom: 20px;
+      border-bottom: 1px solid rgba(0,0,0,.08);
+    }
+    .section-label {
+      font-family: 'DM Sans', sans-serif;
+      font-weight: 600;
+      font-size: 12.8px;
+      text-transform: uppercase;
+      letter-spacing: .6px;
+      color: rgb(212,24,61);
+      line-height: 18px;
+    }
+    .report-title {
+      font-family: 'Noto Serif', serif;
+      font-weight: 400;
+      font-size: 24px;
+      line-height: 32px;
+      color: #000;
+    }
+    .report-subtitle {
+      font-size: 14px;
+      color: rgb(172,161,147);
+      line-height: 1.3;
+    }
+
+    /* ── FORM ───────────────────────────────────────────────── */
+    .form { display: flex; flex-direction: column; gap: 14px; }
+
+    .field-group { display: flex; flex-direction: column; gap: 8px; }
+
+    /* Two-col row: Work Email + Organisation */
+    .field-row {
+      display: flex;
+      gap: 14px;
+    }
+    .field-row .field-group { flex: 1; }
+
+    .field-label {
+      font-size: 14px;
+      font-weight: 400;
+      color: #000;
+      line-height: 18.23px;
+      display: flex;
+      align-items: center;
+      gap: 8px;
+    }
+
+    /* Auto-detected badge */
+    .badge-auto {
+      font-size: 11px;
+      font-weight: 500;
+      color: rgb(21,128,61);
+      background: rgb(220,252,231);
+      border: 1px solid rgb(134,239,172);
+      border-radius: 4px;
+      padding: 1px 6px;
+      line-height: 16px;
+      white-space: nowrap;
+    }
+
+    /* ── INPUTS ─────────────────────────────────────────────── */
+    input[type="text"],
+    input[type="email"],
+    input[type="tel"],
+    input[type="number"],
+    select,
+    textarea {
+      width: 100%;
+      height: 44px;
+      padding: 12px 16px;
+      border: 1px solid rgb(201,201,201);
+      border-radius: 8px;
+      font-family: 'DM Sans', sans-serif;
+      font-weight: 400;
+      font-size: 14px;
+      color: #000;
+      background: #fff;
+      outline: none;
+      transition: border-color .15s, box-shadow .15s;
+      appearance: none;
+      -webkit-appearance: none;
+    }
+    input:focus, select:focus, textarea:focus {
+      border-color: rgb(212,24,61);
+      box-shadow: 0 0 0 2px rgba(212,24,61,.12);
+    }
+    input::placeholder, textarea::placeholder { color: rgb(172,161,147); }
+
+    /* Full Name — with icon */
+    .input-wrap { position: relative; }
+    .input-wrap input { padding-right: 42px; }
+    .input-icon {
+      position: absolute;
+      right: 14px; top: 50%;
+      transform: translateY(-50%);
+      color: rgb(172,161,147);
+      pointer-events: none;
+      display: flex;
+    }
+
+    textarea {
+      height: 70px;
+      padding: 12px 16px;
+      resize: vertical;
+    }
+
+    /* ── PHONE ROW ──────────────────────────────────────────── */
+    .phone-row { display: flex; gap: 8px; align-items: flex-start; }
+
+    .country-wrap { position: relative; width: 88px; flex-shrink: 0; }
+    .country-select { width: 88px; padding-left: 10px; padding-right: 24px; cursor: pointer; }
+    .country-chevron {
+      position: absolute;
+      right: 8px; top: 50%;
+      transform: translateY(-50%);
+      pointer-events: none;
+      color: rgba(0,0,0,.4);
+      display: flex;
+    }
+    .phone-input { flex: 1; }
+
+    /* Send OTP button */
+    .btn-otp {
+      height: 44px;
+      padding: 0 14px;
+      flex-shrink: 0;
+      border: 1px solid rgb(234,176,178);
+      border-radius: 8px;
+      background: rgb(255,243,242);
+      color: rgb(176,31,36);
+      font-family: 'DM Sans', sans-serif;
+      font-weight: 500;
+      font-size: 14px;
+      cursor: pointer;
+      white-space: nowrap;
+      transition: background .2s, border-color .2s, color .2s;
+    }
+    .btn-otp:hover:not(:disabled) {
+      background: rgb(176,31,36);
+      border-color: rgb(176,31,36);
+      color: #fff;
+    }
+    .btn-otp:disabled { opacity: .45; cursor: not-allowed; }
+
+    /* ── OTP PANEL ──────────────────────────────────────────── */
+    /*
+      Figma node 1:616: bg rgb(255,251,246), border rgba(182,152,18,.4), radius 4
+      padding 20, gap 8
+    */
+    .otp-panel {
+      display: none;
+      flex-direction: column;
+      gap: 8px;
+      padding: 20px;
+      background: rgb(255,251,246);
+      border: 1px solid rgba(182,152,18,.4);
+      border-radius: 4px;
+    }
+    .otp-panel.visible { display: flex; }
+
+    .otp-success-title {
+      font-size: 14px;
+      font-weight: 600;
+      color: rgb(21,128,61);
+      line-height: 18px;
+    }
+    .otp-desc {
+      font-size: 13px;
+      color: rgb(60,60,60);
+      line-height: 18px;
+    }
+    .otp-input-row {
+      display: flex;
+      gap: 8px;
+      align-items: center;
+      margin-top: 4px;
+    }
+    .otp-input-wrap { position: relative; flex: 1; }
+    .otp-input-wrap input[type="text"] {
+      height: 44px;
+      padding: 12px 60px 12px 16px;
+      letter-spacing: 3px;
+      font-size: 16px;
+      font-weight: 500;
+    }
+    .otp-timer {
+      position: absolute;
+      right: 14px; top: 50%;
+      transform: translateY(-50%);
+      font-size: 13px;
+      color: rgb(120,120,120);
+      pointer-events: none;
+      font-variant-numeric: tabular-nums;
+    }
+    .btn-resend {
+      font-size: 14px;
+      font-weight: 600;
+      color: rgb(176,31,36);
+      background: none;
+      border: none;
+      cursor: pointer;
+      padding: 0;
+      white-space: nowrap;
+      flex-shrink: 0;
+    }
+    .btn-resend:hover { text-decoration: underline; }
+    .btn-resend:disabled { color: rgb(172,161,147); cursor: not-allowed; text-decoration: none; }
+
+    /* ── CONSENT ────────────────────────────────────────────── */
+    .consent-row { display: flex; align-items: flex-start; gap: 12px; }
+    .consent-cb-wrap { padding-top: 1px; flex-shrink: 0; }
+    .consent-cb-wrap input[type="checkbox"] {
+      width: 20px; height: 20px;
+      border: 1.5px solid #000;
+      border-radius: 4px;
+      accent-color: rgb(212,24,61);
+      cursor: pointer;
+      display: block;
+    }
+    .consent-text {
+      font-size: 14px;
+      font-weight: 400;
+      color: rgb(136,136,136);
+      line-height: 18.23px;
+      cursor: pointer;
+    }
+    .consent-text .link {
+      font-weight: 600;
+      color: rgb(212,24,61);
+      text-decoration: none;
+    }
+    .consent-text .link:hover { text-decoration: underline; }
+
+    /* ── CTA ────────────────────────────────────────────────── */
+    .cta-section { display: flex; flex-direction: column; gap: 16px; }
+
+    /*
+      Active button: linear gradient rgb(176,31,36)→rgb(235,72,78)→rgb(176,31,36)
+      drop shadow: 0 4px 16px rgba(176,31,36,.15)
+      Disabled: solid rgb(224,224,224), text rgb(174,174,174)
+    */
+    .btn-download {
+      width: 100%;
+      height: 44px;
+      border: none;
+      border-radius: 5px;
+      background: rgb(224,224,224);
+      color: rgb(174,174,174);
+      font-family: 'DM Sans', sans-serif;
+      font-weight: 500;
+      font-size: 16px;
+      letter-spacing: .0875px;
+      cursor: not-allowed;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      gap: 8px;
+      position: relative;
+      overflow: hidden;
+      transition: box-shadow .2s;
+    }
+    .btn-download.active {
+      background: linear-gradient(90deg,
+        rgb(176,31,36) 0%,
+        rgb(235,72,78) 50%,
+        rgb(176,31,36) 100%);
+      color: #fff;
+      cursor: pointer;
+      box-shadow: 0 4px 16px rgba(176,31,36,.15);
+    }
+    .btn-download.active:hover {
+      box-shadow: 0 6px 20px rgba(176,31,36,.28);
+    }
+    /* Shimmer overlay */
+    .btn-download.active::after {
+      content: '';
+      position: absolute; inset: 0;
+      background: linear-gradient(105deg,
+        transparent 40%,
+        rgba(255,255,255,.14) 50%,
+        transparent 60%);
+      background-size: 200% 100%;
+      animation: shimmer 2s infinite;
+    }
+    @keyframes shimmer {
+      0%   { background-position: 200% center; }
+      100% { background-position: -200% center; }
+    }
+
+    .trust-badge {
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      gap: 6px;
+    }
+    .trust-badge svg { color: rgb(172,161,147); flex-shrink: 0; }
+    .trust-badge span {
+      font-size: 12px;
+      color: rgb(172,161,147);
+    }
+
+    /* ── FOOTER ─────────────────────────────────────────────── */
+    .footer {
+      width: 100%;
+      background: #fff;
+      border-top: 1px solid rgb(217,213,209);
+      padding: 16px 20px 10px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      flex-shrink: 0;
+    }
+    .footer span {
+      font-size: 14px;
+      color: rgb(138,127,120);
+      line-height: 21px;
+    }
+
+    /* ── SUCCESS SCREEN ─────────────────────────────────────── */
+    .success-screen {
+      display: none;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      gap: 20px;
+      padding: 48px 25px;
+      text-align: center;
+    }
+    .success-screen.visible { display: flex; }
+    .success-icon {
+      width: 64px; height: 64px;
+      border-radius: 50%;
+      background: rgb(220,252,231);
+      display: flex; align-items: center; justify-content: center;
+    }
+    .success-icon svg { color: rgb(21,128,61); }
+    .success-title {
+      font-family: 'Noto Serif', serif;
+      font-size: 22px;
+      font-weight: 400;
+      color: #000;
+      line-height: 1.3;
+    }
+    .success-subtitle {
+      font-size: 14px;
+      color: rgb(172,161,147);
+      line-height: 1.5;
+      max-width: 380px;
+    }
+    .btn-dl-again {
+      height: 44px;
+      padding: 0 28px;
+      border: none;
+      border-radius: 5px;
+      background: linear-gradient(90deg,
+        rgb(176,31,36) 0%,
+        rgb(235,72,78) 50%,
+        rgb(176,31,36) 100%);
+      color: #fff;
+      font-family: 'DM Sans', sans-serif;
+      font-weight: 500;
+      font-size: 15px;
+      cursor: pointer;
+      display: flex;
+      align-items: center;
+      gap: 8px;
+      box-shadow: 0 4px 16px rgba(176,31,36,.15);
+      position: relative;
+      overflow: hidden;
+    }
+    .btn-dl-again::after {
+      content: '';
+      position: absolute; inset: 0;
+      background: linear-gradient(105deg,
+        transparent 40%, rgba(255,255,255,.14) 50%, transparent 60%);
+      background-size: 200% 100%;
+      animation: shimmer 2s infinite;
+    }
+  </style>
+</head>
+<body>
+
+  <!-- ── HEADER ───────────────────────────────────────────── -->
+  <header class="header">
+    <a class="logo" href="#">
+      <div class="logo-icon">
+        <!-- K lettermark -->
+        <svg width="14" height="16" viewBox="0 0 14 16" fill="none">
+          <path d="M2 1v14M2 8l9-7M2 8l9 7" stroke="white" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/>
+        </svg>
+      </div>
+      <div class="logo-divider"></div>
+      <span class="logo-text">KEN RESEARCH</span>
+    </a>
+  </header>
+
+  <!-- ── MAIN ─────────────────────────────────────────────── -->
+  <main>
+    <div class="card">
+
+      <!-- Card Header -->
+      <div class="card-header">
+        <span class="section-label">SAMPLE REPORT DOWNLOAD</span>
+        <h1 class="report-title">Indian Used Two Wheeler Market Outlook<br>To FY 2028</h1>
+        <p class="report-subtitle">Submit your details to instantly access the sample report.</p>
+      </div>
+
+      <!-- Form (shown by default) -->
+      <form class="form" id="mainForm" onsubmit="handleSubmit(event)" novalidate>
+
+        <!-- Full Name -->
+        <div class="field-group">
+          <label class="field-label" for="fullName">Full Name</label>
+          <div class="input-wrap">
+            <input type="text" id="fullName" placeholder="Enter your full name"
+              oninput="onEmailOrName()" autocomplete="name" />
+            <span class="input-icon">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none"
+                stroke="currentColor" stroke-width="1.6"
+                stroke-linecap="round" stroke-linejoin="round">
+                <circle cx="12" cy="8" r="4"/>
+                <path d="M4 20c0-4 3.6-7 8-7s8 3 8 7"/>
+              </svg>
+            </span>
+          </div>
+        </div>
+
+        <!-- Work Email + Organisation (two-col) -->
+        <div class="field-row">
+          <div class="field-group">
+            <label class="field-label" for="workEmail">Work Email</label>
+            <input type="email" id="workEmail" placeholder="email@company.com"
+              oninput="onEmailOrName()" autocomplete="email" />
+          </div>
+          <div class="field-group">
+            <label class="field-label" for="organisation">
+              Company / Organisation
+              <span class="badge-auto" id="autoDetectedBadge" style="display:none">Auto-detected</span>
+            </label>
+            <input type="text" id="organisation" placeholder="Enter your company name"
+              oninput="checkForm()" autocomplete="organization" />
+          </div>
+        </div>
+
+        <!-- Mobile Number -->
+        <div class="field-group">
+          <label class="field-label">Mobile Number</label>
+          <div class="phone-row">
+            <div class="country-wrap">
+              <select class="country-select" id="countryCode" onchange="checkForm()"></select>
+              <span class="country-chevron">
+                <svg width="11" height="11" viewBox="0 0 24 24" fill="none"
+                  stroke="currentColor" stroke-width="2.5"
+                  stroke-linecap="round" stroke-linejoin="round">
+                  <polyline points="6 9 12 15 18 9"/>
+                </svg>
+              </span>
+            </div>
+            <input type="tel" class="phone-input" id="mobileNumber"
+              placeholder="Enter mobile number"
+              oninput="this.value=this.value.replace(/\D/g,''); checkForm()"
+              autocomplete="tel" />
+            <button type="button" class="btn-otp" id="sendOtpBtn"
+              onclick="handleSendOTP()" disabled>Send OTP</button>
+          </div>
+        </div>
+
+        <!-- OTP Panel (hidden until OTP sent) -->
+        <div class="otp-panel" id="otpPanel">
+          <div class="otp-success-title">OTP sent successfully</div>
+          <div class="otp-desc" id="otpDesc">
+            Please enter the 6-digit code sent to <span id="otpTarget"></span>
+          </div>
+          <div class="otp-input-row">
+            <div class="otp-input-wrap">
+              <input type="text" id="otpInput" placeholder="Enter 6-digit OTP"
+                maxlength="6" oninput="this.value=this.value.replace(/\D/g,''); checkForm()"
+                autocomplete="one-time-code" />
+              <span class="otp-timer" id="otpTimer">00:46</span>
+            </div>
+            <button type="button" class="btn-resend" id="resendBtn"
+              onclick="handleResendOTP()" disabled>Resend OTP</button>
+          </div>
+        </div>
+
+        <!-- What is your requirement? -->
+        <div class="field-group">
+          <label class="field-label" for="requirement">What is your requirement?</label>
+          <textarea id="requirement" placeholder="Tell us about your business needs"
+            oninput="checkForm()"></textarea>
+        </div>
+
+        <!-- Consent -->
+        <div class="consent-row">
+          <div class="consent-cb-wrap">
+            <input type="checkbox" id="consent" onchange="checkForm()" />
+          </div>
+          <label class="consent-text" for="consent">
+            I agree to be contacted by Ken Research and accept the
+            <a class="link" href="#">Privacy Policy</a> and
+            <a class="link" href="#">Terms.</a>
+          </label>
+        </div>
+
+        <!-- Download CTA -->
+        <div class="cta-section">
+          <button type="submit" class="btn-download" id="downloadBtn" disabled>
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none"
+              stroke="currentColor" stroke-width="2"
+              stroke-linecap="round" stroke-linejoin="round">
+              <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/>
+              <polyline points="7 10 12 15 17 10"/>
+              <line x1="12" y1="15" x2="12" y2="3"/>
+            </svg>
+            Download Sample Report
+          </button>
+          <div class="trust-badge">
+            <svg width="13" height="13" viewBox="0 0 24 24" fill="none"
+              stroke="currentColor" stroke-width="2"
+              stroke-linecap="round" stroke-linejoin="round">
+              <path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/>
+            </svg>
+            <span>Your data is secure and never shared.</span>
+          </div>
+        </div>
+      </form>
+
+      <!-- Success Screen (hidden until verified) -->
+      <div class="success-screen" id="successScreen">
+        <div class="success-icon">
+          <svg width="32" height="32" viewBox="0 0 24 24" fill="none"
+            stroke="currentColor" stroke-width="2.2"
+            stroke-linecap="round" stroke-linejoin="round">
+            <polyline points="20 6 9 17 4 12"/>
+          </svg>
+        </div>
+        <h2 class="success-title">Report Ready to Download!</h2>
+        <p class="success-subtitle">
+          Thank you. Your sample report for <strong>Indian Used Two Wheeler Market Outlook To FY 2028</strong> is ready.
+        </p>
+        <button class="btn-dl-again" onclick="triggerDownload()">
+          <svg width="15" height="15" viewBox="0 0 24 24" fill="none"
+            stroke="currentColor" stroke-width="2"
+            stroke-linecap="round" stroke-linejoin="round">
+            <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/>
+            <polyline points="7 10 12 15 17 10"/>
+            <line x1="12" y1="15" x2="12" y2="3"/>
+          </svg>
+          Download Report
+        </button>
+      </div>
+
+    </div>
+  </main>
+
+  <!-- ── FOOTER ─────────────────────────────────────────── -->
+  <footer class="footer">
+    <span>© 2026 Ken Research. All rights reserved.</span>
+    <span>Global Strategy Consulting Firm</span>
+  </footer>
+
+  <script>
+    // ── Country data ───────────────────────────────────────────
+    const COUNTRIES = [
+      {f:'🇺🇸',c:'+1',  i:'US'},{f:'🇬🇧',c:'+44', i:'GB'},
+      {f:'🇮🇳',c:'+91', i:'IN'},{f:'🇦🇺',c:'+61', i:'AU'},
+      {f:'🇨🇦',c:'+1',  i:'CA'},{f:'🇩🇪',c:'+49', i:'DE'},
+      {f:'🇫🇷',c:'+33', i:'FR'},{f:'🇯🇵',c:'+81', i:'JP'},
+      {f:'🇸🇬',c:'+65', i:'SG'},{f:'🇦🇪',c:'+971',i:'AE'},
+      {f:'🇸🇦',c:'+966',i:'SA'},{f:'🇧🇷',c:'+55', i:'BR'},
+      {f:'🇨🇳',c:'+86', i:'CN'},{f:'🇰🇷',c:'+82', i:'KR'},
+      {f:'🇳🇱',c:'+31', i:'NL'},{f:'🇸🇪',c:'+46', i:'SE'},
+      {f:'🇮🇹',c:'+39', i:'IT'},{f:'🇪🇸',c:'+34', i:'ES'},
+      {f:'🇲🇽',c:'+52', i:'MX'},{f:'🇿🇦',c:'+27', i:'ZA'},
+    ];
+    const ccSel = document.getElementById('countryCode');
+    COUNTRIES.forEach(c => {
+      const o = document.createElement('option');
+      o.value = c.c + '|' + c.i;
+      o.textContent = c.f + ' ' + c.c;
+      if (c.i === 'US') o.selected = true;
+      ccSel.appendChild(o);
+    });
+
+    // ── Auto-detect company from email domain ──────────────────
+    function extractCompany(email) {
+      const domain = email.split('@')[1]?.toLowerCase();
+      if (!domain) return '';
+      const blocked = ['gmail','yahoo','hotmail','outlook','icloud','live','me','msn','aol','protonmail'];
+      const part = domain.split('.')[0];
+      if (!part || blocked.includes(part)) return '';
+      return part.charAt(0).toUpperCase() + part.slice(1).replace(/[-_]/g, ' ');
+    }
+
+    let companyAutoDetected = false;
+    function onEmailOrName() {
+      const email = document.getElementById('workEmail').value;
+      const orgField = document.getElementById('organisation');
+      const badge = document.getElementById('autoDetectedBadge');
+      if (!companyAutoDetected || !orgField.dataset.manual) {
+        const company = extractCompany(email);
+        if (company) {
+          orgField.value = company;
+          badge.style.display = 'inline';
+          companyAutoDetected = true;
+        } else if (companyAutoDetected) {
+          orgField.value = '';
+          badge.style.display = 'none';
+          companyAutoDetected = false;
+        }
+      }
+      checkForm();
+    }
+    document.getElementById('organisation').addEventListener('input', function() {
+      this.dataset.manual = '1';
+      document.getElementById('autoDetectedBadge').style.display = 'none';
+      companyAutoDetected = false;
+      checkForm();
+    });
+
+    // ── OTP State ──────────────────────────────────────────────
+    let otpSent = false;
+    let timerInterval = null;
+    let timerSeconds = 46;
+
+    // ── Validation ─────────────────────────────────────────────
+    function checkForm() {
+      const fullName  = document.getElementById('fullName').value.trim();
+      const email     = document.getElementById('workEmail').value.trim();
+      const org       = document.getElementById('organisation').value.trim();
+      const mobile    = document.getElementById('mobileNumber').value.trim();
+      const otp       = document.getElementById('otpInput').value.trim();
+      const consent   = document.getElementById('consent').checked;
+
+      // Send OTP button: enable once mobile has digits
+      document.getElementById('sendOtpBtn').disabled = mobile.length < 5;
+
+      // If OTP panel is visible, require 6-digit OTP
+      const otpRequired = document.getElementById('otpPanel').classList.contains('visible');
+      const otpOk = !otpRequired || otp.length === 6;
+
+      const formOk = fullName && email && org && mobile && otpOk && consent;
+      const dlBtn = document.getElementById('downloadBtn');
+      dlBtn.disabled = !formOk;
+      dlBtn.classList.toggle('active', formOk);
+    }
+
+    // ── Timer helpers ──────────────────────────────────────────
+    function startTimer(secs) {
+      timerSeconds = secs;
+      clearInterval(timerInterval);
+      updateTimerDisplay();
+      const resendBtn = document.getElementById('resendBtn');
+      resendBtn.disabled = true;
+      timerInterval = setInterval(() => {
+        timerSeconds--;
+        updateTimerDisplay();
+        if (timerSeconds <= 0) {
+          clearInterval(timerInterval);
+          resendBtn.disabled = false;
+        }
+      }, 1000);
+    }
+    function updateTimerDisplay() {
+      const m = String(Math.floor(timerSeconds / 60)).padStart(2, '0');
+      const s = String(timerSeconds % 60).padStart(2, '0');
+      document.getElementById('otpTimer').textContent = m + ':' + s;
+    }
+
+    // ── Send OTP ───────────────────────────────────────────────
+    function handleSendOTP() {
+      const mobile = document.getElementById('mobileNumber').value.trim();
+      if (mobile.length < 5) return;
+
+      const code = document.getElementById('countryCode').value.split('|')[0];
+      const btn  = document.getElementById('sendOtpBtn');
+      btn.disabled = true;
+      btn.textContent = 'Sending…';
+
+      // Simulate API call
+      setTimeout(() => {
+        otpSent = true;
+        btn.textContent = 'Resend OTP';
+        btn.disabled = false;
+
+        // Show OTP panel
+        document.getElementById('otpTarget').textContent = code + ' ' + mobile;
+        const panel = document.getElementById('otpPanel');
+        panel.classList.add('visible');
+        panel.style.display = 'flex';
+
+        // Start countdown
+        startTimer(46);
+        document.getElementById('otpInput').focus();
+        checkForm();
+        showToast('OTP Sent ✓', 'Check your mobile for the 6-digit code.');
+      }, 1000);
+    }
+
+    // ── Resend OTP ─────────────────────────────────────────────
+    function handleResendOTP() {
+      document.getElementById('otpInput').value = '';
+      document.getElementById('resendBtn').disabled = true;
+      startTimer(46);
+      showToast('OTP Resent ✓', 'A new code has been sent.');
+      checkForm();
+    }
+
+    // ── Submit ─────────────────────────────────────────────────
+    function handleSubmit(e) {
+      e.preventDefault();
+      const otp = document.getElementById('otpInput').value.trim();
+
+      // If OTP not sent yet, show a reminder
+      if (!otpSent) {
+        showToast('Verify Mobile', 'Please click "Send OTP" to verify your number first.', true);
+        return;
+      }
+
+      // Validate OTP (demo: any 6 digits pass)
+      if (otp.length !== 6) {
+        showToast('Invalid OTP', 'Please enter the 6-digit code sent to your mobile.', true);
+        return;
+      }
+
+      const btn = document.getElementById('downloadBtn');
+      btn.disabled = true;
+      btn.textContent = 'Verifying…';
+
+      setTimeout(() => {
+        clearInterval(timerInterval);
+        // Hide form, show success
+        document.getElementById('mainForm').style.display = 'none';
+        document.getElementById('successScreen').classList.add('visible');
+        triggerDownload();
+      }, 1200);
+    }
+
+    // ── Trigger download ───────────────────────────────────────
+    function triggerDownload() {
+      const a = document.createElement('a');
+      a.href = '/sample-reports/sample-report.pdf';
+      a.download = 'Ken-Research-Sample-Report.pdf';
+      document.body.appendChild(a);
+      a.click();
+      document.body.removeChild(a);
+    }
+
+    // ── Toast ──────────────────────────────────────────────────
+    function showToast(title, msg, isError) {
+      const t = document.createElement('div');
+      t.style.cssText = `
+        position:fixed;bottom:24px;right:24px;z-index:9999;
+        background:${isError ? 'rgb(176,31,36)' : '#1a1a1a'};
+        color:#fff;padding:12px 18px;border-radius:8px;
+        font-family:'DM Sans',sans-serif;font-size:14px;
+        box-shadow:0 4px 20px rgba(0,0,0,.2);
+        display:flex;flex-direction:column;gap:2px;
+        max-width:300px;animation:toastIn .25s ease;
+      `;
+      t.innerHTML = `<strong style="font-weight:600">${title}</strong><span style="opacity:.8;font-size:13px">${msg}</span>`;
+      document.body.appendChild(t);
+      setTimeout(() => {
+        t.style.animation = 'toastOut .25s ease forwards';
+        setTimeout(() => t.remove(), 300);
+      }, 3500);
+    }
+
+    // Toast keyframes
+    const style = document.createElement('style');
+    style.textContent = `
+      @keyframes toastIn  { from{opacity:0;transform:translateY(12px)} to{opacity:1;transform:translateY(0)} }
+      @keyframes toastOut { from{opacity:1;transform:translateY(0)}    to{opacity:0;transform:translateY(12px)} }
+    `;
+    document.head.appendChild(style);
+  </script>
+</body>
+</html>

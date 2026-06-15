@@ -1,0 +1,62 @@
+@import url('https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,600&family=DM+Sans:wght@300;400;500;600&display=swap');
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* ── Project K Design System v4.3 tokens ─────────────────────────── */
+:root {
+  /* Backgrounds */
+  --warm-200: #f9f7f6;
+  --warm-300: #f5f2f1;
+  --warm-400: #ede8e6;
+
+  /* Brand accent — max 5% of page */
+  --red-600: #b01f24;
+  --red-700: #8f191d;
+
+  /* Innovation depth */
+  --purple-600: #806ce0;
+  --purple-500: #9b8ae6;
+  --purple-400: #b5a9ed;
+
+  /* Trust / data */
+  --periwinkle-500: #c3c6f9;
+  --perano-500: #dfeafa;
+
+  /* Neutrals */
+  --black-900: #0f0f0f;
+  --black-800: #1a1a1a;
+  --black-700: #2d2d2d;
+  --black-600: #4a4a4a;
+  --black-500: #6b6b6b;
+
+  /* Dark sections */
+  --dark-900: #0c0c18;
+  --dark-800: #12121e;
+  --dark-700: #1a1a2e;
+}
+
+/* ── Base reset ───────────────────────────────────────────────────── */
+*, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+html { scroll-behavior: auto; } /* Lenis handles smooth scroll */
+body {
+  font-family: 'DM Sans', system-ui, sans-serif;
+  background: var(--warm-200);
+  color: var(--black-800);
+  overflow-x: hidden;
+  -webkit-font-smoothing: antialiased;
+}
+
+/* ── Typography ───────────────────────────────────────────────────── */
+.font-serif { font-family: 'Noto Serif', Georgia, serif; font-optical-sizing: auto; }
+.font-sans  { font-family: 'DM Sans', system-ui, sans-serif; }
+
+/* ── Hero network node float animation ───────────────────────────── */
+@keyframes nodeFloat {
+  0%, 100% { transform: translateY(0); }
+  50%       { transform: translateY(-8px); }
+}
+
+/* ── Scroll-bar hide for carousel ────────────────────────────────── */
+.scrollbar-none { scrollbar-width: none; }
+.scrollbar-none::-webkit-scrollbar { display: none; }

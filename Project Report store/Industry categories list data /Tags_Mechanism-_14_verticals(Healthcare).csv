@@ -1,0 +1,1631 @@
+Category,Sub-Category,Tags,Sub-Tags
+Healthcare,Ambulatory Health Care Services,Offices of Physicians,Offices of Physicians
+,,Offices of Dentists,Offices of Dentists
+,,Offices of Other Health Practitioners,Offices of Chiropractors
+,,,Offices of Optometrists
+,,,Offices of Mental Health Practitioners (except Physicians)
+,,,"Offices of Physical, Occupational and Speech Therapists, and Audiologists"
+,,,Offices of All Other Health Practitioners
+,,Outpatient Care Centers,Family Planning Centers
+,,,Outpatient Mental Health and Substance Abuse Centers
+,,,Other Outpatient Care Centers
+,,Medical and Diagnostic Laboratories,Medical and Diagnostic Laboratories
+,,Home Health Care Services,Home Health Care Services
+,,Other Ambulatory Health Care Services,Ambulance Services
+,,,All Other Ambulatory Health Care Services
+,Hospitals,General Medical and Surgical Hospitals,General Medical and Surgical Hospitals
+,,Psychiatric and Substance Abuse Hospitals,Psychiatric and Substance Abuse Hospitals
+,,Specialty (except Psychiatric and Substance Abuse) Hospitals,Specialty (except Psychiatric and Substance Abuse) Hospitals
+,Nursing and Residential Care Facilities,Nursing Care Facilities (Skilled Nursing Facilities),Nursing Care Facilities (Skilled Nursing Facilities)
+,,"Residential Intellectual and Developmental Disability, Mental Health, and Substance Abuse Facilities",Residential Intellectual and Developmental Disability Facilities
+,,,Residential Mental Health and Substance Abuse Facilities
+,,Continuing Care Retirement Communities and Assisted Living Facilities for the Elderly,Continuing Care Retirement Communities and Assisted Living Facilities for the Elderly
+,,Other Residential Care Facilities,Other Residential Care Facilities
+,Social Assistance,Individual and Family Services,Child and Youth Services
+,,,Services for the Elderly and Persons with Disabilities
+,,,Other Individual and Family Services
+,,"Community Food and Housing, and Emergency and Other Relief Services",Community Food Services
+,,,Community Housing Services
+,,,Emergency and Other Relief Services
+,,Vocational Rehabilitation Services,Vocational Rehabilitation Services
+,,Child Care Services,Child Care Services
+,General Medical and Surgical Hospitals,Emergency Care Services,Trauma Care
+,,,Cardiac Emergencies
+,,,Stroke Response
+,,,Burn Treatment
+,,,Pediatric Emergencies
+,,,Orthopedic Injuries
+,,,Respiratory Distress
+,,,Poison Management
+,,,Wound Care
+,,,Ambulance Services
+,,Surgical Services,General Surgery
+,,,Cardiothoracic Surgery
+,,,Neurosurgery
+,,,Orthopedic Surgery
+,,,Plastic Surgery
+,,,ENT Surgery
+,,,Bariatric Surgery
+,,,Vascular Surgery
+,,,Urological Surgery
+,,,Robotic Surgery
+,,Intensive Care Units (ICU),Medical ICU
+,,,Surgical ICU
+,,,Pediatric ICU
+,,,Neonatal ICU
+,,,Cardiac ICU
+,,,Neurological ICU
+,,,Trauma ICU
+,,,Burn ICU
+,,,Respiratory ICU
+,,,Post-Operative ICU
+,,Outpatient Services,Day Surgery
+,,,Diagnostic Imaging
+,,,Outpatient Rehabilitation
+,,,Minor Procedures
+,,,Specialty Clinics
+,,,Telemedicine Consultations
+,,,Preventive Care
+,,,Wound Care Clinics
+,,,Laboratory Testing
+,,,Vaccination Clinics
+,,Inpatient Care Services,General Ward Care
+,,,Private Room Care
+,,,Maternity Ward
+,,,Pediatric Ward
+,,,Oncology Ward
+,,,Cardiology Ward
+,,,Post-Surgical Recovery
+,,,Neurology Ward
+,,,Orthopedic Ward
+,,,Geriatric Care
+,,Diagnostic Services,MRI Scans
+,,,CT Scans
+,,,X-Rays
+,,,Ultrasounds
+,,,Mammography
+,,,Endoscopy
+,,,Blood Tests
+,,,Genetic Testing
+,,,ECG/EKG
+,,,Biopsy Services
+,,Rehabilitation Services,Physical Therapy
+,,,Occupational Therapy
+,,,Speech Therapy
+,,,Cardiac Rehabilitation
+,,,Neurological Rehabilitation
+,,,Orthopedic Rehabilitation
+,,,Pulmonary Rehabilitation
+,,,Sports Injury Rehabilitation
+,,,Pediatric Rehabilitation
+,,,Pain Management
+,,Maternity Services,Prenatal Care
+,,,Labor and Delivery
+,,,Postnatal Care
+,,,High-Risk Pregnancy Care
+,,,Midwifery Services
+,,,Neonatal Care
+,,,Lactation Consulting
+,,,Family Planning Services
+,,,Antenatal Classes
+,,,Newborn Screening
+,,Oncology Services,Chemotherapy
+,,,Radiation Therapy
+,,,Surgical Oncology
+,,,Immunotherapy
+,,,Palliative Care
+,,,Oncology Diagnostics
+,,,Pediatric Oncology
+,,,Hematology-Oncology
+,,,Cancer Screening
+,,,Cancer Support Services
+,,Cardiology Services,Heart Disease Diagnosis
+,,,Cardiac Catheterization
+,,,Angioplasty
+,,,Electrophysiology Studies
+,,,Pacemaker Implantation
+,,,Cardiac Rehabilitation
+,,,Heart Failure Management
+,,,Pediatric Cardiology
+,,,Non-Invasive Cardiology
+,,,Cardiac Surgery
+,Specialty Hospitals,Cardiac Hospitals,Coronary Artery Disease Treatment
+,,,Heart Valve Surgery
+,,,Cardiac Rehabilitation Programs
+,,,Electrophysiology Services
+,,,Pediatric Cardiology
+,,,Advanced Cardiac Imaging
+,,,Heart Transplant Services
+,,,Interventional Cardiology
+,,,Congenital Heart Defect Surgery
+,,,Cardiac Intensive Care
+,,Orthopedic Hospitals,Joint Replacement Surgery
+,,,Sports Medicine Services
+,,,Spine Surgery
+,,,Arthroscopy Procedures
+,,,Pediatric Orthopedics
+,,,Fracture Treatment
+,,,Bone Tumor Management
+,,,Orthopedic Rehabilitation
+,,,Hand and Wrist Surgery
+,,,Foot and Ankle Surgery
+,,Neurology Hospitals,Stroke Treatment Centers
+,,,Epilepsy Monitoring Units
+,,,Neurorehabilitation Services
+,,,Pediatric Neurology
+,,,Brain Tumor Surgery
+,,,Neuroimaging Services
+,,,Neurodegenerative Disease Care
+,,,Movement Disorder Treatment
+,,,Multiple Sclerosis Centers
+,,,Neurosurgical Intensive Care
+,,Oncology Hospitals,Radiation Therapy
+,,,Chemotherapy Services
+,,,Bone Marrow Transplants
+,,,Pediatric Oncology
+,,,Breast Cancer Treatment
+,,,Prostate Cancer Care
+,,,Immunotherapy Services
+,,,Cancer Screening Programs
+,,,Surgical Oncology
+,,,Palliative Cancer Care
+,,Maternity Hospitals,High-Risk Pregnancy Care
+,,,Neonatal Intensive Care Units (NICU)
+,,,Obstetric Ultrasound Services
+,,,Prenatal Classes
+,,,Midwifery Services
+,,,Labor and Delivery Suites
+,,,Postnatal Care Services
+,,,Lactation Consulting
+,,,Birthing Centers
+,,,Family Planning Services
+,,Rehabilitation Hospitals,Physical Therapy Services
+,,,Occupational Therapy
+,,,Speech-Language Therapy
+,,,Stroke Rehabilitation
+,,,Spinal Cord Injury Rehabilitation
+,,,Cardiac Rehabilitation
+,,,Pain Management Programs
+,,,Orthopedic Rehabilitation
+,,,Cognitive Rehabilitation
+,,,Neurological Rehabilitation
+,,Pediatric Hospitals,Pediatric Intensive Care Units (PICU)
+,,,Pediatric Surgery
+,,,Child Development Services
+,,,Pediatric Oncology
+,,,Neonatal Care
+,,,Pediatric Cardiology
+,,,Pediatric Endocrinology
+,,,Child Psychology Services
+,,,Pediatric Emergency Services
+,,,Vaccination Clinics
+,,Psychiatric Hospitals,Inpatient Mental Health Services
+,,,Outpatient Counseling
+,,,Substance Abuse Treatment
+,,,Adolescent Psychiatry
+,,,Geriatric Psychiatry
+,,,Eating Disorder Treatment
+,,,Mood Disorder Management
+,,,PTSD Treatment Programs
+,,,Cognitive Behavioral Therapy
+,,,Electroconvulsive Therapy (ECT)
+,,Dermatology Hospitals,Skin Cancer Treatment
+,,,Cosmetic Dermatology Services
+,,,Pediatric Dermatology
+,,,Mohs Surgery
+,,,Acne Treatment Programs
+,,,Psoriasis Management
+,,,Eczema Care Services
+,,,Laser Skin Treatments
+,,,Hair and Nail Disorders
+,,,Dermatopathology Services
+,,Ophthalmology Hospitals,Cataract Surgery
+,,,Glaucoma Treatment
+,,,LASIK and Refractive Surgery
+,,,Pediatric Ophthalmology
+,,,Corneal Transplants
+,,,Retina and Vitreous Services
+,,,Eye Injury Treatment
+,,,Low Vision Services
+,,,Ocular Oncology
+,,,Dry Eye Clinics
+,Outpatient Care Centers,Primary Care Clinics,Preventive Care Services
+,,,Routine Check-Ups
+,,,Vaccination Services
+,,,Health Screenings
+,,,Chronic Disease Management
+,,,Telehealth Consultations
+,,,Family Medicine
+,,,Physical Examinations
+,,,Minor Injury Treatments
+,,,Diagnostic Testing
+,,Urgent Care Centers,Acute Illness Treatment
+,,,Minor Fracture Care
+,,,Wound Care Services
+,,,Lab Testing
+,,,Walk-In Appointments
+,,,Respiratory Illness Care
+,,,On-Site X-Rays
+,,,Sports Injury Care
+,,,IV Fluids and Hydration
+,,,Sutures and Stitches
+,,Specialty Clinics,Cardiology Services
+,,,Dermatology Consultations
+,,,Endocrinology Care
+,,,Gastroenterology Services
+,,,Orthopedic Treatments
+,,,Neurology Consultations
+,,,Rheumatology Services
+,,,Allergy and Immunology Care
+,,,Pulmonology Services
+,,,Urology Consultations
+,,Surgical Centers,Same-Day Surgeries
+,,,Ambulatory Procedures
+,,,Pre-Operative Evaluations
+,,,Post-Operative Care
+,,,Minimally Invasive Surgery
+,,,Orthopedic Surgeries
+,,,Cataract Surgeries
+,,,Hernia Repairs
+,,,Cosmetic Procedures
+,,,Pain Management Injections
+,,Rehabilitation Centers,Physical Therapy
+,,,Occupational Therapy
+,,,Speech Therapy
+,,,Sports Rehabilitation
+,,,Post-Surgical Rehab
+,,,Neurological Rehabilitation
+,,,Pain Management Therapy
+,,,Cardiac Rehabilitation
+,,,Pulmonary Rehabilitation
+,,,Geriatric Rehabilitation
+,,Mental Health Clinics,Individual Counseling
+,,,Group Therapy Sessions
+,,,Psychiatry Services
+,,,Cognitive Behavioral Therapy
+,,,Family Counseling
+,,,Substance Abuse Treatment
+,,,Stress Management
+,,,Trauma Therapy
+,,,Behavioral Assessments
+,,,Crisis Intervention
+,,Diagnostic Centers,Imaging Services
+,,,Laboratory Testing
+,,,MRI Scans
+,,,CT Scans
+,,,Ultrasound Services
+,,,Mammography
+,,,Blood Tests
+,,,Biopsy Procedures
+,,,EKG Services
+,,,Genetic Testing
+,,Pediatric Clinics,Well-Child Visits
+,,,Immunizations
+,,,Growth and Development Checks
+,,,Pediatric Screenings
+,,,Acute Illness Treatment
+,,,Childhood Obesity Management
+,,,Pediatric Allergies
+,,,Behavioral Assessments
+,,,Newborn Care
+,,,Adolescent Health Services
+,,Women's Health Clinics,Prenatal Care
+,,,Postnatal Care
+,,,Gynecological Exams
+,,,Family Planning Services
+,,,Breast Cancer Screenings
+,,,Menopause Management
+,,,Pap Smears
+,,,Fertility Consultations
+,,,Ultrasound Services
+,,,Hormone Therapy
+,,Pain Management Centers,Chronic Pain Evaluations
+,,,Nerve Block Injections
+,,,Epidural Injections
+,,,Joint Injections
+,,,Trigger Point Therapy
+,,,Physical Therapy for Pain
+,,,Medication Management
+,,,Acupuncture Services
+,,,Chiropractic Services
+,,,Radiofrequency Ablation
+,Ambulatory Health Services,Primary Care Services,Family Medicine
+,,,General Check-Ups
+,,,Pediatric Care
+,,,Preventive Screenings
+,,,Immunizations
+,,,Chronic Disease Management
+,,,Health Risk Assessments
+,,,Blood Pressure Monitoring
+,,,Nutrition Counseling
+,,,Patient Education
+,,Specialty Clinics,Cardiology Services
+,,,Dermatology Consultations
+,,,Endocrinology Appointments
+,,,Orthopedic Consultations
+,,,Neurology Services
+,,,Gastroenterology Visits
+,,,Pulmonology Care
+,,,Rheumatology Clinics
+,,,Urology Consultations
+,,,Allergy and Immunology Services
+,,Urgent Care Services,Minor Injury Treatment
+,,,Flu and Cold Treatment
+,,,Fracture Stabilization
+,,,Wound Care
+,,,Rapid Diagnostics
+,,,Fever Management
+,,,Sprain and Strain Treatment
+,,,Dehydration Treatment
+,,,On-Site Lab Testing
+,,,Immediate X-Rays
+,,Diagnostic Imaging Services,MRI Scans
+,,,CT Scans
+,,,Ultrasound Imaging
+,,,X-Ray Services
+,,,Mammography
+,,,Bone Density Scans
+,,,PET Scans
+,,,Fluoroscopy
+,,,Doppler Ultrasound
+,,,Dental Imaging
+,,Outpatient Surgery Centers,Same-Day Surgeries
+,,,Minimally Invasive Procedures
+,,,Arthroscopic Surgery
+,,,Endoscopic Procedures
+,,,Cosmetic Surgeries
+,,,Eye Surgeries
+,,,ENT Procedures
+,,,Pain Management Injections
+,,,Biopsies
+,,,Hernia Repairs
+,,Physical Therapy Services,Injury Rehabilitation
+,,,Post-Surgical Therapy
+,,,Mobility Training
+,,,Balance and Fall Prevention
+,,,Strength Conditioning
+,,,Pain Relief Exercises
+,,,Manual Therapy
+,,,Joint Mobilization
+,,,Sports Injury Rehab
+,,,Gait Training
+,,Mental Health Services,Individual Therapy
+,,,Group Counseling
+,,,Cognitive Behavioral Therapy
+,,,Psychiatric Evaluations
+,,,Addiction Counseling
+,,,Anxiety Management
+,,,Depression Treatment
+,,,Stress Management
+,,,Trauma Therapy
+,,,Family Counseling
+,,Home Health Services,In-Home Nursing Care
+,,,Medication Management
+,,,Wound Care at Home
+,,,Physical Therapy at Home
+,,,Occupational Therapy at Home
+,,,Speech Therapy at Home
+,,,Health Monitoring Services
+,,,Palliative Care
+,,,Personal Care Assistance
+,,,Meal Preparation Services
+,,Rehabilitation Centers,Post-Injury Rehab
+,,,Post-Surgical Recovery
+,,,Occupational Therapy
+,,,Speech and Language Therapy
+,,,Cardiopulmonary Rehabilitation
+,,,Neurological Rehab
+,,,Orthopedic Rehabilitation
+,,,Pain Management Programs
+,,,Cognitive Rehabilitation
+,,,Vocational Rehabilitation
+,,Telehealth Services,Virtual Doctor Visits
+,,,Online Mental Health Counseling
+,,,Remote Patient Monitoring
+,,,Virtual Diagnosis
+,,,E-Prescriptions
+,,,Teletherapy
+,,,Video Consultations
+,,,Digital Health Assessments
+,,,Online Follow-Up Care
+,,,Virtual Health Education
+,Physicians' Offices,General Practice,Preventive Care
+,,,Annual Physical Exams
+,,,Vaccination Services
+,,,Health Screenings
+,,,Chronic Disease Management
+,,,Acute Illness Treatment
+,,,Family Health Services
+,,,Wellness Counseling
+,,,Minor Injury Care
+,,,Patient Education
+,,Pediatric Care,Newborn Checkups
+,,,Growth Monitoring
+,,,Childhood Immunizations
+,,,Developmental Screenings
+,,,Adolescent Health Services
+,,,Common Childhood Illnesses
+,,,Pediatric Nutrition Counseling
+,,,School Physicals
+,,,Behavioral Assessments
+,,,Parental Guidance
+,,Cardiology Services,Heart Health Screenings
+,,,ECG/EKG Testing
+,,,Hypertension Management
+,,,Cholesterol Monitoring
+,,,Cardiac Stress Testing
+,,,Heart Disease Prevention
+,,,Arrhythmia Diagnosis
+,,,Heart Failure Treatment
+,,,Angina Management
+,,,Cardiac Rehabilitation
+,,Dermatology Services,Skin Cancer Screening
+,,,Acne Treatment
+,,,Psoriasis Management
+,,,Eczema Care
+,,,Mole Removal
+,,,Cosmetic Dermatology
+,,,Skin Allergy Testing
+,,,Wart Treatment
+,,,Anti-Aging Treatments
+,,,Scar Revision
+,,Orthopedic Care,Joint Pain Management
+,,,Fracture Treatment
+,,,Sports Injuries
+,,,Arthritis Care
+,,,Back Pain Therapy
+,,,Orthopedic Surgery Consultations
+,,,Mobility Assessments
+,,,Post-Surgical Rehabilitation
+,,,Bone Density Scans
+,,,Tendonitis Treatment
+,,Gynecology Services,Routine Pap Smears
+,,,Family Planning
+,,,Prenatal Care
+,,,Menstrual Disorder Management
+,,,Menopause Counseling
+,,,Breast Health Screenings
+,,,HPV Vaccinations
+,,,Hormone Replacement Therapy
+,,,Pelvic Exams
+,,,Infertility Consultations
+,,Neurology Services,Migraine Management
+,,,Seizure Disorder Treatment
+,,,Neuropathy Care
+,,,Multiple Sclerosis Management
+,,,Stroke Prevention
+,,,Parkinson's Disease Care
+,,,Dementia Diagnosis
+,,,Sleep Disorder Evaluation
+,,,Nerve Conduction Studies
+,,,Cognitive Assessments
+,,Ophthalmology Services,Vision Testing
+,,,Glaucoma Screening
+,,,Cataract Evaluation
+,,,LASIK Consultations
+,,,Dry Eye Treatment
+,,,Diabetic Eye Exams
+,,,Macular Degeneration Management
+,,,Eye Infections
+,,,Contact Lens Fitting
+,,,Pediatric Eye Care
+,,Psychiatry Services,Anxiety Disorder Treatment
+,,,Depression Management
+,,,ADHD Evaluation and Treatment
+,,,Bipolar Disorder Care
+,,,PTSD Therapy
+,,,Addiction Counseling
+,,,Sleep Disorder Treatment
+,,,Personality Disorder Management
+,,,Cognitive Behavioral Therapy (CBT)
+,,,Crisis Intervention
+,,Endocrinology Services,Diabetes Management
+,,,Thyroid Disorder Treatment
+,,,Hormonal Imbalance Therapy
+,,,Obesity Treatment
+,,,Osteoporosis Care
+,,,Adrenal Gland Disorders
+,,,Pituitary Disorders
+,,,Metabolic Syndrome Management
+,,,Growth Disorder Diagnosis
+,,,Reproductive Endocrinology
+,Dental Services,Preventive Dentistry,Dental Checkups
+,,,Oral Hygiene Instructions
+,,,Professional Teeth Cleaning
+,,,Fluoride Treatments
+,,,Dental Sealants
+,,,Plaque Control
+,,,Early Cavity Detection
+,,,Gum Disease Prevention
+,,,X-Ray Screenings
+,,,Diet Counseling for Oral Health
+,,Restorative Dentistry,Dental Fillings
+,,,Tooth-Colored Fillings
+,,,Inlays and Onlays
+,,,Dental Crowns
+,,,Bridges
+,,,Dental Implants
+,,,Root Canal Therapy
+,,,Denture Fittings
+,,,Cavity Repairs
+,,,Temporary Restorations
+,,Cosmetic Dentistry,Teeth Whitening
+,,,Veneers
+,,,Dental Bonding
+,,,Gum Contouring
+,,,Tooth Reshaping
+,,,Smile Makeovers
+,,,Enamel Microabrasion
+,,,Composite Veneers
+,,,Lip Repositioning
+,,,Full-Mouth Rehabilitation
+,,Orthodontic Services,Metal Braces
+,,,Ceramic Braces
+,,,Clear Aligners
+,,,Retainers
+,,,Space Maintainers
+,,,Palatal Expanders
+,,,Lingual Braces
+,,,Orthodontic Consultation
+,,,Headgear Fittings
+,,,Bite Corrections
+,,Pediatric Dentistry,Infant Oral Care
+,,,Child-Friendly Dental Exams
+,,,Dental Sealants for Kids
+,,,Fluoride Treatments for Kids
+,,,Baby Tooth Extractions
+,,,Cavity Prevention in Children
+,,,Orthodontic Assessments for Kids
+,,,Habit Counseling (Thumb-Sucking)
+,,,Pulp Therapy
+,,,Early Orthodontic Intervention
+,,Periodontics,Gum Disease Treatment
+,,,Scaling and Root Planing
+,,,Gum Grafting
+,,,Pocket Reduction Surgery
+,,,Periodontal Maintenance
+,,,Crown Lengthening
+,,,Laser Gum Therapy
+,,,Bone Grafting
+,,,Guided Tissue Regeneration
+,,,Periodontal Consultations
+,,Endodontics,Root Canal Therapy
+,,,Retreatment of Root Canals
+,,,Apicoectomy
+,,,Pulp Capping
+,,,Internal Bleaching
+,,,Dental Trauma Management
+,,,Cracked Tooth Repair
+,,,Vital Pulp Therapy
+,,,Endodontic Surgery
+,,,Pain Management in Endodontics
+,,Prosthodontics,Complete Dentures
+,,,Partial Dentures
+,,,Dental Bridges
+,,,Crowns and Caps
+,,,Implant-Supported Dentures
+,,,Full Mouth Reconstruction
+,,,Occlusal Rehabilitation
+,,,Veneer Placement
+,,,Maxillofacial Prosthetics
+,,,Prosthetic Consultations
+,,Oral Surgery,Tooth Extractions
+,,,Wisdom Teeth Removal
+,,,Dental Implant Placement
+,,,Bone Grafting
+,,,Sinus Lift Surgery
+,,,Corrective Jaw Surgery
+,,,Oral Pathology Treatment
+,,,TMJ Disorder Surgery
+,,,Cleft Lip and Palate Repair
+,,,Frenectomy
+,,Dental Radiology,Intraoral X-Rays
+,,,Panoramic X-Rays
+,,,Cephalometric X-Rays
+,,,Cone Beam CT Scans
+,,,Digital Radiography
+,,,3D Imaging
+,,,Bitewing Radiographs
+,,,Full Mouth Series X-Rays
+,,,Occlusal X-Rays
+,,,Radiology Consultations
+,Home Health Care Services,Personal Care Services,Bathing Assistance
+,,,Grooming Assistance
+,,,Dressing Support
+,,,Personal Hygiene
+,,,Mobility Support
+,,,Toileting Assistance
+,,,Incontinence Care
+,,,Oral Care
+,,,Nail Care
+,,,Skin Care
+,,Skilled Nursing Care,Medication Administration
+,,,IV Therapy
+,,,Wound Care
+,,,Post-Surgical Care
+,,,Chronic Disease Management
+,,,Catheter Care
+,,,Injections
+,,,Blood Pressure Monitoring
+,,,Diabetes Management
+,,,Pain Management
+,,Physical Therapy,Strength Training
+,,,Mobility Exercises
+,,,Range of Motion Therapy
+,,,Balance Training
+,,,Gait Training
+,,,Pain Relief Exercises
+,,,Injury Rehabilitation
+,,,Post-Surgical Recovery
+,,,Fall Prevention Therapy
+,,,Home Exercise Programs
+,,Occupational Therapy,Daily Living Skills Training
+,,,Hand Function Improvement
+,,,Fine Motor Skill Development
+,,,Adaptive Equipment Training
+,,,Cognitive Rehabilitation
+,,,Ergonomic Assessments
+,,,Home Safety Evaluations
+,,,Energy Conservation Techniques
+,,,Sensory Integration Therapy
+,,,Joint Protection Techniques
+,,Speech Therapy,Language Development
+,,,Swallowing Therapy
+,,,Cognitive-Communication Therapy
+,,,Voice Therapy
+,,,Fluency Therapy
+,,,Articulation Therapy
+,,,Aphasia Therapy
+,,,Speech Sound Disorders
+,,,Social Communication Training
+,,,Communication Device Training
+,,Medical Social Services,Counseling Services
+,,,Family Support Services
+,,,Community Resource Referrals
+,,,Crisis Intervention
+,,,Case Management
+,,,Mental Health Assessments
+,,,Grief Counseling
+,,,Financial Assistance Coordination
+,,,Patient Advocacy
+,,,Discharge Planning
+,,Companion Care Services,Companionship Visits
+,,,Recreational Activities
+,,,Meal Preparation
+,,,Light Housekeeping
+,,,Errand Services
+,,,Grocery Shopping
+,,,Transportation Assistance
+,,,Medication Reminders
+,,,Conversation and Social Interaction
+,,,Appointment Scheduling
+,,Home Health Aide Services,Vital Signs Monitoring
+,,,Basic Wound Care
+,,,Mobility Assistance
+,,,Medication Reminders
+,,,Nutrition Support
+,,,Exercise Assistance
+,,,Bathing and Grooming Help
+,,,Toileting Support
+,,,Safety Supervision
+,,,Health Status Reporting
+,,Respite Care Services,Short-Term Care Relief
+,,,Emergency Care Relief
+,,,Overnight Care
+,,,Weekend Care
+,,,Scheduled Breaks for Caregivers
+,,,In-Home Supervision
+,,,Companionship During Respite
+,,,Temporary Personal Care
+,,,Temporary Nursing Care
+,,,Flexible Scheduling
+,,Palliative Care Services,Pain Management
+,,,Symptom Control
+,,,Emotional Support
+,,,Spiritual Support
+,,,End-of-Life Planning
+,,,Family Counseling
+,,,Advanced Care Planning
+,,,Bereavement Support
+,,,Comfort Care
+,,,Quality of Life Management
+,Nursing Care Facilities,Skilled Nursing Services,24-Hour Nursing Care
+,,,Post-Operative Care
+,,,Wound Care
+,,,IV Therapy
+,,,Catheter Care
+,,,Pain Management
+,,,Medication Administration
+,,,Respiratory Therapy
+,,,Vital Signs Monitoring
+,,,Specialized Rehabilitation
+,,Long-Term Care,Chronic Illness Management
+,,,Daily Living Assistance
+,,,Mobility Support
+,,,Memory Care Services
+,,,Nutrition and Meal Planning
+,,,Social and Recreational Activities
+,,,Family Counseling
+,,,Medication Management
+,,,Palliative Care
+,,,Safety and Supervision
+,,Rehabilitation Services,Physical Therapy
+,,,Occupational Therapy
+,,,Speech Therapy
+,,,Stroke Rehabilitation
+,,,Cardiac Rehab
+,,,Orthopedic Rehab
+,,,Prosthetic Training
+,,,Balance and Coordination Therapy
+,,,Neurological Rehab
+,,,Pain Relief Exercises
+,,Memory Care Services,Alzheimer’s Care
+,,,Dementia Support
+,,,Cognitive Stimulation
+,,,Safe Environment Design
+,,,Behavioral Therapy
+,,,Memory Enhancement Programs
+,,,Music and Art Therapy
+,,,Sensory Stimulation Activities
+,,,Personalized Care Plans
+,,,Caregiver Support
+,,Respite Care Services,Short-Term Stays
+,,,Temporary Relief for Caregivers
+,,,Day Care Services
+,,,Weekend Care Services
+,,,Emergency Respite Care
+,,,Social Engagement Programs
+,,,Basic Medical Monitoring
+,,,Transportation Services
+,,,Home-Like Environment
+,,,Recreational Activities
+,,Hospice Care Services,End-of-Life Care
+,,,Pain and Symptom Management
+,,,Emotional Support
+,,,Grief Counseling
+,,,Spiritual Care Services
+,,,Family Bereavement Support
+,,,Comfort and Dignity Care
+,,,Medication Management for Terminal Illnesses
+,,,Volunteer Support Services
+,,,24/7 On-Call Nurse Support
+,,Palliative Care Services,Symptom Relief
+,,,Pain Management Plans
+,,,Emotional and Psychological Support
+,,,Family Communication Services
+,,,Quality of Life Improvement
+,,,Spiritual Counseling
+,,,Advance Care Planning
+,,,Nausea and Fatigue Management
+,,,Personalized Care Plans
+,,,Coordination with Specialists
+,,Post-Acute Care Services,Recovery Support After Hospitalization
+,,,Post-Surgical Care
+,,,Chronic Disease Management
+,,,Rehabilitation Therapies
+,,,Skilled Nursing Support
+,,,Medication Management
+,,,Nutritional Support
+,,,Pain and Wound Management
+,,,Physical Mobility Assistance
+,,,Home Transition Services
+,,Assisted Living Support,Personal Care Assistance
+,,,Medication Reminders
+,,,Meal Preparation
+,,,Bathing and Grooming Assistance
+,,,Mobility and Transfer Support
+,,,Transportation Services
+,,,Social and Recreational Programs
+,,,Housekeeping Services
+,,,Safety Checks
+,,,Laundry Services
+,,Specialized Nursing Units,Cardiac Care Units
+,,,Stroke Care Units
+,,,Orthopedic Care Units
+,,,Respiratory Care Units
+,,,Ventilator Support Units
+,,,Bariatric Care Units
+,,,Oncology Care Units
+,,,Wound Care Units
+,,,Geriatric Psychiatry Units
+,,,Diabetes Management Units
+,Assisted Living Facilities,Resident Care Services,Personal Care Assistance
+,,,Medication Management
+,,,Health Monitoring
+,,,Bathing and Grooming
+,,,Dressing Assistance
+,,,Mobility Support
+,,,Incontinence Care
+,,,Meal Assistance
+,,,Vital Signs Monitoring
+,,,Daily Living Support
+,,Wellness Programs,Fitness Classes
+,,,Yoga and Meditation
+,,,Nutritional Counseling
+,,,Mental Health Support
+,,,Chronic Disease Management
+,,,Physical Therapy
+,,,Wellness Workshops
+,,,Group Exercise
+,,,Health Screenings
+,,,Stress Reduction Programs
+,,Recreational Activities,Arts and Crafts
+,,,Movie Nights
+,,,Music Therapy
+,,,Gardening Clubs
+,,,Book Clubs
+,,,Game Nights
+,,,Social Gatherings
+,,,Educational Lectures
+,,,Outdoor Excursions
+,,,Holiday Celebrations
+,,Dining Services,Customized Meal Plans
+,,,Diet-Specific Menus
+,,,In-Room Dining
+,,,Community Dining Events
+,,,Nutrition Management
+,,,Chef-Prepared Meals
+,,,Snacks and Beverages
+,,,Hydration Programs
+,,,Meal Delivery Services
+,,,Special Occasion Dining
+,,Safety and Security,24/7 Surveillance
+,,,Emergency Call Systems
+,,,Fall Prevention Plans
+,,,Security Personnel
+,,,Fire Safety Drills
+,,,Medication Safety Protocols
+,,,Secure Entry and Exit
+,,,Resident Safety Checks
+,,,Health Emergency Plans
+,,,Evacuation Procedures
+,,Housekeeping Services,Room Cleaning
+,,,Laundry Services
+,,,Linen Changes
+,,,Trash Removal
+,,,Disinfection Services
+,,,Bathroom Cleaning
+,,,Floor Cleaning
+,,,Window Cleaning
+,,,Common Area Maintenance
+,,,Deep Cleaning Services
+,,Transportation Services,Medical Appointments Transport
+,,,Shopping Trips
+,,,Recreational Outings
+,,,Group Transportation
+,,,Personalized Transport Services
+,,,Wheelchair Accessible Vehicles
+,,,Scheduled Shuttle Services
+,,,Emergency Transportation
+,,,Community Event Transport
+,,,Airport Transfers
+,,Memory Care Services,Alzheimer’s Care
+,,,Dementia Support Programs
+,,,Cognitive Stimulation Therapy
+,,,Memory Exercises
+,,,Sensory Stimulation Activities
+,,,Secure Memory Care Units
+,,,Family Support and Counseling
+,,,Daily Memory Journals
+,,,Reminiscence Therapy
+,,,Personalized Memory Plans
+,,Medical Services,On-Site Physician Visits
+,,,Regular Health Assessments
+,,,Prescription Management
+,,,Physical Examinations
+,,,Chronic Condition Monitoring
+,,,Palliative Care
+,,,Rehabilitation Services
+,,,Dental Services
+,,,Vision Care
+,,,Hearing Care
+,,Social Support Services,Family Communication Plans
+,,,Counseling Services
+,,,Support Groups
+,,,Companionship Services
+,,,Community Integration
+,,,Volunteer Programs
+,,,Resident Advocacy
+,,,Transition Support
+,,,Bereavement Support
+,,,Life Enrichment Programs
+,Mental Health and Substance Abuse Centers,Mental Health Counseling,Individual Therapy
+,,,Group Therapy
+,,,Cognitive Behavioral Therapy (CBT)
+,,,Dialectical Behavioral Therapy (DBT)
+,,,Trauma-Focused Therapy
+,,,Anger Management Counseling
+,,,Grief Counseling
+,,,Stress Management Therapy
+,,,Couples Counseling
+,,,Family Counseling
+,,Substance Abuse Treatment,Alcohol Addiction Treatment
+,,,Drug Addiction Recovery Programs
+,,,Detoxification Services
+,,,Medication-Assisted Treatment (MAT)
+,,,Relapse Prevention Programs
+,,,12-Step Programs
+,,,Harm Reduction Services
+,,,Outpatient Rehab
+,,,Inpatient Rehabilitation
+,,,Sober Living Homes
+,,Psychiatric Services,Psychiatric Evaluations
+,,,Medication Management
+,,,Psychopharmacology
+,,,Mood Disorder Treatment
+,,,Anxiety Disorder Management
+,,,Schizophrenia Treatment
+,,,Personality Disorder Therapy
+,,,ADHD Treatment
+,,,Bipolar Disorder Care
+,,,Emergency Psychiatric Services
+,,Crisis Intervention Services,Suicide Prevention Hotline
+,,,Emergency Mental Health Response
+,,,Crisis Counseling
+,,,Mobile Crisis Units
+,,,Walk-In Crisis Centers
+,,,Trauma Crisis Services
+,,,Online Crisis Support
+,,,Immediate Stabilization Programs
+,,,Crisis Peer Support
+,,,24/7 Crisis Helplines
+,,Addiction Counseling,Individual Addiction Counseling
+,,,Group Addiction Counseling
+,,,Family Support for Addicts
+,,,Motivational Interviewing
+,,,Dual Diagnosis Treatment
+,,,Addiction Recovery Planning
+,,,Coping Skills Training
+,,,Behavioral Modification Therapy
+,,,Addiction Relapse Analysis
+,,,Support Groups for Addicts
+,,Rehabilitation Programs,Physical Rehabilitation Services
+,,,Occupational Therapy
+,,,Behavioral Rehabilitation
+,,,Holistic Recovery Programs
+,,,Life Skills Development
+,,,Vocational Rehabilitation
+,,,Cognitive Rehabilitation Therapy
+,,,Community Reintegration Programs
+,,,Relapse Prevention Training
+,,,Post-Rehab Support
+,,Therapy for Children & Teens,Child Psychotherapy
+,,,Play Therapy
+,,,Adolescent Group Therapy
+,,,School-Based Mental Health Services
+,,,Parent-Child Interaction Therapy (PCIT)
+,,,Trauma Therapy for Youth
+,,,Teen Substance Abuse Counseling
+,,,Developmental Disorders Treatment
+,,,Family Therapy for Youth
+,,,Bullying Intervention Services
+,,Behavioral Health Services,Anger Management Programs
+,,,Stress Reduction Therapy
+,,,Sleep Disorder Therapy
+,,,Eating Disorder Treatment
+,,,Impulse Control Disorder Therapy
+,,,Habit Reversal Training
+,,,Behavioral Activation Therapy
+,,,Social Skills Training
+,,,Self-Harm Reduction Services
+,,,Obsessive-Compulsive Disorder (OCD) Therapy
+,,Trauma Recovery Services,PTSD Counseling
+,,,EMDR Therapy
+,,,Sexual Assault Survivor Support
+,,,Domestic Violence Counseling
+,,,Childhood Trauma Therapy
+,,,Trauma-Informed Care
+,,,Trauma Support Groups
+,,,Disaster Trauma Counseling
+,,,Military Trauma Therapy
+,,,Critical Incident Stress Management
+,,Holistic Mental Health Care,Mindfulness-Based Therapy
+,,,Meditation and Relaxation Therapy
+,,,Yoga Therapy
+,,,Art and Music Therapy
+,,,Acupuncture for Mental Health
+,,,Nutrition and Mental Health
+,,,Exercise-Based Therapy
+,,,Animal-Assisted Therapy
+,,,Spiritual Counseling
+,,,Breathwork Therapy
+,Rehabilitation Centers,Physical Rehabilitation Centers,Orthopedic Recovery
+,,,Post-Surgery Rehabilitation
+,,,Mobility Training
+,,,Balance Therapy
+,,,Prosthetic Training
+,,,Gait Analysis
+,,,Muscle Strengthening
+,,,Joint Replacement Therapy
+,,,Pain Management Therapy
+,,,Injury Prevention Programs
+,,Drug Rehabilitation Centers,Detox Programs
+,,,Inpatient Treatment
+,,,Outpatient Programs
+,,,12-Step Programs
+,,,Group Counseling
+,,,Individual Therapy
+,,,Relapse Prevention
+,,,Aftercare Support
+,,,Family Counseling
+,,,Holistic Treatment
+,,Alcohol Rehabilitation Centers,Alcohol Detox
+,,,Inpatient Alcohol Rehab
+,,,Outpatient Alcohol Rehab
+,,,Behavioral Therapy
+,,,Alcohol Counseling
+,,,Group Therapy
+,,,Relapse Management
+,,,Sober Living Programs
+,,,Cognitive-Behavioral Therapy (CBT)
+,,,Dual Diagnosis Treatment
+,,Mental Health Rehabilitation,Anxiety Disorder Therapy
+,,,Depression Recovery
+,,,PTSD Treatment
+,,,Bipolar Disorder Management
+,,,Schizophrenia Support
+,,,Cognitive Rehabilitation
+,,,Psychosocial Rehabilitation
+,,,Group Psychotherapy
+,,,Individual Counseling
+,,,Emotional Resilience Training
+,,Occupational Rehabilitation Centers,Work-Related Injury Recovery
+,,,Ergonomic Training
+,,,Functional Capacity Evaluation
+,,,Vocational Training
+,,,Return-to-Work Programs
+,,,Skills Re-Training
+,,,Workplace Adaptation
+,,,Career Counseling
+,,,Job Placement Support
+,,,Injury Prevention Education
+,,Neurological Rehabilitation Centers,Stroke Recovery
+,,,Traumatic Brain Injury Therapy
+,,,Spinal Cord Injury Rehab
+,,,Parkinson's Disease Therapy
+,,,Multiple Sclerosis Therapy
+,,,Neuroplasticity Training
+,,,Cognitive Function Therapy
+,,,Speech and Language Therapy
+,,,Motor Skill Rehabilitation
+,,,Balance and Coordination Therapy
+,,Cardiac Rehabilitation Centers,Post-Heart Surgery Rehab
+,,,Exercise Training for Heart Patients
+,,,Heart Health Education
+,,,Blood Pressure Management
+,,,Stress Management Programs
+,,,Nutritional Counseling
+,,,Smoking Cessation Support
+,,,Cholesterol Management
+,,,Aerobic Fitness Training
+,,,Medication Management
+,,Pediatric Rehabilitation Centers,Developmental Delay Therapy
+,,,Pediatric Physical Therapy
+,,,Speech Therapy for Children
+,,,Occupational Therapy for Children
+,,,Autism Spectrum Disorder Support
+,,,Behavioral Therapy for Kids
+,,,Sensory Integration Therapy
+,,,Early Intervention Programs
+,,,Play Therapy
+,,,Family Education and Support
+,,Sports Rehabilitation Centers,Athletic Injury Recovery
+,,,Sports-Specific Training
+,,,Strength and Conditioning Programs
+,,,Concussion Management
+,,,ACL Injury Rehab
+,,,Rotator Cuff Therapy
+,,,Running Injury Rehabilitation
+,,,Flexibility and Mobility Training
+,,,Injury Prevention Programs
+,,,Performance Enhancement
+,,Addiction Recovery Centers,Substance Abuse Counseling
+,,,Dual Diagnosis Treatment
+,,,Residential Treatment Programs
+,,,Outpatient Addiction Treatment
+,,,Detoxification Services
+,,,Cognitive-Behavioral Therapy (CBT)
+,,,Motivational Interviewing
+,,,Sober Living Homes
+,,,Relapse Prevention Programs
+,,,Holistic Recovery Services
+,Diagnostic Imaging Services,X-Ray Services,Digital X-Ray Imaging
+,,,Chest X-Ray
+,,,Orthopedic X-Ray
+,,,Dental X-Ray
+,,,Full-Body X-Ray
+,,,Contrast X-Ray
+,,,Abdominal X-Ray
+,,,Portable X-Ray Services
+,,,Pediatric X-Ray
+,,,Mammography X-Ray
+,,Magnetic Resonance Imaging (MRI),Brain MRI
+,,,Spine MRI
+,,,Joint MRI
+,,,Cardiac MRI
+,,,Abdominal MRI
+,,,Pelvic MRI
+,,,Full-Body MRI
+,,,Breast MRI
+,,,Functional MRI (fMRI)
+,,,Magnetic Resonance Angiography (MRA)
+,,Computed Tomography (CT) Scan,Head CT Scan
+,,,Chest CT Scan
+,,,Abdominal CT Scan
+,,,Pelvic CT Scan
+,,,Spine CT Scan
+,,,Sinus CT Scan
+,,,Cardiac CT Scan
+,,,Full-Body CT Scan
+,,,CT Angiography
+,,,Virtual Colonoscopy CT
+,,Ultrasound Imaging,Abdominal Ultrasound
+,,,Pelvic Ultrasound
+,,,Obstetric Ultrasound
+,,,Thyroid Ultrasound
+,,,Doppler Ultrasound
+,,,Breast Ultrasound
+,,,Musculoskeletal Ultrasound
+,,,Prostate Ultrasound
+,,,Pediatric Ultrasound
+,,,Carotid Artery Ultrasound
+,,Mammography Services,Digital Mammography
+,,,3D Mammography (Tomosynthesis)
+,,,Screening Mammogram
+,,,Diagnostic Mammogram
+,,,Breast Ultrasound
+,,,Breast MRI
+,,,Breast Biopsy
+,,,Dense Breast Imaging
+,,,Contrast-Enhanced Mammography
+,,,Mobile Mammography Services
+,,Fluoroscopy Services,Upper GI Series
+,,,Barium Swallow Test
+,,,Barium Enema
+,,,Arthrography
+,,,Hysterosalpingography (HSG)
+,,,Myelogram
+,,,Cystography
+,,,Voiding Cystourethrogram (VCUG)
+,,,Catheter Placement
+,,,Cardiac Fluoroscopy
+,,Positron Emission Tomography (PET) Scan,Brain PET Scan
+,,,Cardiac PET Scan
+,,,Oncology PET Scan
+,,,Full-Body PET Scan
+,,,PET/CT Imaging
+,,,PET/MRI Imaging
+,,,Metabolic PET Scan
+,,,Neurology PET Scan
+,,,Inflammatory Disease PET
+,,,Infection Imaging PET
+,,Nuclear Medicine Imaging,Bone Scan
+,,,Thyroid Scan
+,,,Cardiac Stress Test
+,,,Gallium Scan
+,,,Renal Scan
+,,,Lung Ventilation/Perfusion Scan
+,,,Gastric Emptying Study
+,,,Hepatobiliary Scan
+,,,Parathyroid Scan
+,,,SPECT Scan
+,,Bone Densitometry (DEXA Scan),Spine Bone Density Scan
+,,,Hip Bone Density Scan
+,,,Full-Body DEXA Scan
+,,,Pediatric Bone Density Scan
+,,,Forearm Bone Density Scan
+,,,Osteoporosis Screening
+,,,Body Composition Analysis
+,,,Vertebral Fracture Assessment
+,,,Follow-Up DEXA Scan
+,,,Peripheral DEXA Scan
+,,Interventional Radiology,Angiography
+,,,Embolization Procedures
+,,,Tumor Ablation
+,,,Biopsy Procedures
+,,,Stent Placement
+,,,Catheter-Based Therapies
+,,,Radiofrequency Ablation
+,,,Chemoembolization
+,,,Thrombolysis
+,,,Image-Guided Drainage
+,Child Care Services,Daycare Services,Infant Care Programs
+,,,Toddler Care Programs
+,,,Preschool Care Services
+,,,After-School Programs
+,,,Full-Day Care Services
+,,,Half-Day Care Services
+,,,Drop-In Care Services
+,,,Weekend Care Services
+,,,Holiday Care Services
+,,,Multi-Age Group Care
+,,Nanny Services,Live-In Nannies
+,,,Live-Out Nannies
+,,,Part-Time Nannies
+,,,Full-Time Nannies
+,,,Specialized Infant Nannies
+,,,Bilingual Nannies
+,,,Night-Time Nannies
+,,,Emergency Nanny Services
+,,,Temporary Nannies
+,,,Nanny Share Programs
+,,Babysitting Services,On-Demand Babysitters
+,,,Evening Babysitting
+,,,Weekend Babysitting
+,,,Event Babysitters
+,,,Vacation Babysitters
+,,,Sibling Babysitting
+,,,Overnight Babysitting
+,,,Last-Minute Babysitting
+,,,Long-Term Babysitting
+,,,Special Needs Babysitters
+,,Preschool Programs,Montessori Preschool
+,,,Play-Based Learning
+,,,Academic-Focused Preschool
+,,,Language Immersion Preschool
+,,,Art-Focused Preschool
+,,,STEM-Focused Preschool
+,,,Outdoor Preschool Programs
+,,,Half-Day Preschool
+,,,Full-Day Preschool
+,,,Cooperative Preschool Programs
+,,After-School Care,Homework Assistance
+,,,Enrichment Classes
+,,,Sports Programs
+,,,Arts and Crafts Programs
+,,,STEM Clubs
+,,,Music Lessons
+,,,Drama and Theater Classes
+,,,Language Classes
+,,,Outdoor Play Sessions
+,,,Computer Skills Programs
+,,Early Learning Centers,Cognitive Development Programs
+,,,Language Development Programs
+,,,Social Skills Development
+,,,Motor Skills Development
+,,,Emotional Intelligence Programs
+,,,Literacy Readiness
+,,,Numeracy Skills
+,,,Creative Play Programs
+,,,Science Exploration
+,,,Early Technology Education
+,,Family Child Care,Home-Based Care
+,,,Mixed Age Group Care
+,,,Personalized Care Plans
+,,,Flexible Scheduling
+,,,Small Group Settings
+,,,Meal and Nutrition Services
+,,,Outdoor Play Areas
+,,,Parent Involvement Programs
+,,,Learning Through Play
+,,,Daily Routines and Structure
+,,Drop-In Child Care,Hourly Care Services
+,,,Emergency Care Services
+,,,Flexible Scheduling
+,,,Short-Term Child Care
+,,,Evening Drop-In Care
+,,,Weekend Drop-In Care
+,,,Holiday Drop-In Care
+,,,Play-Based Activities
+,,,Educational Playtime
+,,,Social Interaction Programs
+,,Special Needs Child Care,Autism Care Programs
+,,,ADHD Support Services
+,,,Physical Disabilities Care
+,,,Speech Therapy Support
+,,,Behavioral Therapy Support
+,,,Individualized Care Plans
+,,,Sensory Integration Activities
+,,,Occupational Therapy Support
+,,,Inclusive Play Programs
+,,,Emotional Support Services
+,,Infant Care Services,Newborn Care Programs
+,,,Feeding Support Services
+,,,Diaper Changing Services
+,,,Sleep Training Programs
+,,,Infant Massage Therapy
+,,,Tummy Time Activities
+,,,Sensory Stimulation Programs
+,,,Developmental Milestone Tracking
+,,,Parent-Infant Bonding Programs
+,,,Safe Sleep Education
+,Social Work Services,Child Welfare Services,Foster Care Placement
+,,,Adoption Support
+,,,Child Protection Investigations
+,,,Family Reunification Services
+,,,Child Abuse Prevention Programs
+,,,Parenting Education
+,,,Court Advocacy for Children
+,,,Child Counseling Services
+,,,Early Childhood Intervention
+,,,Residential Care for Children
+,,Elder Care Services,In-Home Care Services
+,,,Senior Companionship Programs
+,,,Elder Abuse Prevention
+,,,Nursing Home Placement
+,,,Assisted Living Support
+,,,Memory Care Programs
+,,,Respite Care Services
+,,,Financial Assistance for Seniors
+,,,Health and Wellness for Seniors
+,,,Legal Advocacy for Elderly
+,,Substance Abuse Services,Drug Rehabilitation Programs
+,,,Alcohol Treatment Centers
+,,,Detoxification Services
+,,,Counseling for Addiction
+,,,Group Therapy for Substance Abuse
+,,,Relapse Prevention Programs
+,,,Family Support for Addicts
+,,,Sober Living Homes
+,,,Crisis Intervention Services
+,,,Peer Support Programs
+,,Mental Health Services,Individual Counseling
+,,,Group Therapy Sessions
+,,,Crisis Intervention Counseling
+,,,Cognitive Behavioral Therapy
+,,,Suicide Prevention Programs
+,,,Trauma Counseling
+,,,Anxiety and Depression Support
+,,,Psychiatric Evaluation Services
+,,,Mental Health Advocacy
+,,,School-Based Mental Health Services
+,,Homeless Support Services,Emergency Shelters
+,,,Transitional Housing Programs
+,,,Food and Nutrition Services
+,,,Employment Assistance for Homeless
+,,,Homeless Outreach Programs
+,,,Clothing and Hygiene Support
+,,,Mental Health Services for Homeless
+,,,Substance Abuse Support for Homeless
+,,,Case Management for Homeless
+,,,Housing First Initiatives
+,,Family Support Services,Parenting Classes
+,,,Family Counseling
+,,,Domestic Violence Support
+,,,Financial Assistance Programs
+,,,Childcare Services
+,,,Divorce Mediation
+,,,Conflict Resolution Services
+,,,Family Crisis Intervention
+,,,Marriage Counseling
+,,,Family Reunification Services
+,,Disability Services,Accessibility Support Programs
+,,,Assistive Technology Services
+,,,Job Placement for Disabled Individuals
+,,,Independent Living Support
+,,,Special Education Advocacy
+,,,Transportation Services for Disabled
+,,,Rehabilitation Services
+,,,Respite Care for Caregivers
+,,,Legal Rights Advocacy for Disabled
+,,,Inclusive Recreation Programs
+,,Community Development Services,Neighborhood Improvement Programs
+,,,Youth Engagement Programs
+,,,Volunteer Coordination Services
+,,,Community Resource Centers
+,,,Public Health Initiatives
+,,,Skill Development Workshops
+,,,Affordable Housing Development
+,,,Community Safety Programs
+,,,Civic Engagement Programs
+,,,Disaster Preparedness Programs
+,,Victim Support Services,Crime Victim Advocacy
+,,,Domestic Abuse Counseling
+,,,Sexual Assault Support
+,,,Victim Compensation Services
+,,,Legal Support for Victims
+,,,Crisis Hotline Services
+,,,Grief and Trauma Counseling
+,,,Emergency Shelter for Victims
+,,,Court Accompaniment Services
+,,,Protective Order Assistance
+,,Immigrant and Refugee Services,Resettlement Programs
+,,,Language and Translation Services
+,,,Employment Assistance for Immigrants
+,,,Legal Support for Immigration
+,,,Housing Support for Refugees
+,,,Cultural Integration Programs
+,,,Citizenship Preparation Classes
+,,,Mental Health Support for Refugees
+,,,Education Services for Immigrants
+,,,Family Reunification Support
+,Physical and Occupational Therapy,Orthopedic Physical Therapy,Joint Mobilization
+,,,Post-Surgical Rehabilitation
+,,,Fracture Recovery
+,,,Ligament Injury Rehab
+,,,Tendonitis Treatment
+,,,Osteoarthritis Management
+,,,Sports Injury Rehab
+,,,Spine Rehabilitation
+,,,Postural Correction
+,,,Manual Therapy Techniques
+,,Neurological Physical Therapy,Stroke Recovery
+,,,Traumatic Brain Injury Rehab
+,,,Multiple Sclerosis Therapy
+,,,Parkinson’s Disease Therapy
+,,,Spinal Cord Injury Rehab
+,,,Balance Training
+,,,Gait Training
+,,,Vestibular Rehabilitation
+,,,Neuromuscular Re-education
+,,,Functional Mobility Training
+,,Pediatric Physical Therapy,Developmental Delay Treatment
+,,,Cerebral Palsy Management
+,,,Motor Skill Development
+,,,Balance and Coordination Training
+,,,Orthotic Assessment
+,,,Pediatric Injury Rehab
+,,,Gross Motor Skill Training
+,,,Play-Based Therapy
+,,,Strength and Endurance Training
+,,,Post-Surgical Pediatric Rehab
+,,Geriatric Physical Therapy,Fall Prevention Training
+,,,Arthritis Management
+,,,Osteoporosis Prevention
+,,,Joint Replacement Rehab
+,,,Mobility Enhancement
+,,,Balance Improvement
+,,,Pain Management for Seniors
+,,,Functional Independence Training
+,,,Strength Training for Elderly
+,,,Cognitive-Motor Integration
+,,Hand Therapy,Hand Injury Rehabilitation
+,,,Carpal Tunnel Syndrome Treatment
+,,,Tendon Repair Therapy
+,,,Hand Strengthening Exercises
+,,,Grip Training
+,,,Fine Motor Skill Development
+,,,Scar Management Techniques
+,,,Finger Dexterity Training
+,,,Wrist Mobility Exercises
+,,,Joint Protection Strategies
+,,Cardiopulmonary Therapy,Pulmonary Rehabilitation
+,,,Cardiac Rehabilitation
+,,,Breathing Exercises
+,,,Endurance Training
+,,,Aerobic Conditioning
+,,,Oxygen Therapy
+,,,Post-Heart Surgery Recovery
+,,,COPD Management
+,,,Energy Conservation Training
+,,,Functional Fitness for Cardiac Patients
+,,Sports Rehabilitation,ACL Injury Rehab
+,,,Rotator Cuff Rehab
+,,,Sports Performance Enhancement
+,,,Injury Prevention Programs
+,,,Agility Training
+,,,Strength and Conditioning
+,,,Concussion Management
+,,,Return-to-Play Protocols
+,,,Flexibility and Mobility Training
+,,,Plyometric Training
+,,Occupational Therapy,Activities of Daily Living (ADL) Training
+,,,Cognitive Rehabilitation
+,,,Sensory Integration Therapy
+,,,Adaptive Equipment Training
+,,,Work Conditioning Programs
+,,,Ergonomic Assessments
+,,,Fine Motor Skill Development
+,,,Visual-Perceptual Training
+,,,Handwriting Improvement
+,,,Home Safety Assessments
+,,Vestibular Therapy,Dizziness Management
+,,,Balance Retraining
+,,,Vertigo Treatment
+,,,Gaze Stabilization Exercises
+,,,Habituation Exercises
+,,,Canalith Repositioning Maneuvers
+,,,Motion Sensitivity Training
+,,,Fall Risk Reduction
+,,,Post-Concussion Balance Therapy
+,,,Visual-Vestibular Integration
+,,Women's Health Therapy,Prenatal Physical Therapy
+,,,Postnatal Rehabilitation
+,,,Pelvic Floor Muscle Training
+,,,Urinary Incontinence Management
+,,,Diastasis Recti Treatment
+,,,Post-Mastectomy Rehab
+,,,C-Section Recovery
+,,,Pregnancy-Related Back Pain Relief
+,,,Menopause-Related Therapy
+,,,Breast Cancer Rehabilitation
+,Public Health Programs,Immunization Programs,Vaccine Distribution
+,,,Childhood Immunizations
+,,,Influenza Vaccination Drives
+,,,COVID-19 Vaccination Campaigns
+,,,Booster Dose Programs
+,,,Travel Vaccination Clinics
+,,,Community Vaccination Outreach
+,,,School-Based Vaccination Programs
+,,,Adult Immunization Awareness
+,,,Immunization Record Keeping
+,,Mental Health Initiatives,Suicide Prevention Programs
+,,,Community Counseling Services
+,,,Mental Health Awareness Campaigns
+,,,Stress Management Workshops
+,,,Substance Abuse Recovery Programs
+,,,Depression Screening
+,,,School Mental Health Programs
+,,,Workplace Mental Health Initiatives
+,,,Crisis Intervention Services
+,,,PTSD Support Services
+,,Maternal and Child Health,Prenatal Care Services
+,,,Postnatal Care Programs
+,,,Child Nutrition Programs
+,,,Breastfeeding Support Services
+,,,Family Planning Clinics
+,,,Newborn Screening
+,,,Parenting Education Workshops
+,,,Immunizations for Infants
+,,,Child Growth Monitoring
+,,,Safe Delivery Services
+,,Disease Prevention Programs,Infectious Disease Control
+,,,Chronic Disease Management
+,,,Malaria Prevention Campaigns
+,,,HIV/AIDS Awareness
+,,,Tuberculosis Screening
+,,,Hepatitis Prevention
+,,,Zika Virus Control Programs
+,,,Dengue Fever Awareness
+,,,Non-Communicable Disease Education
+,,,Vaccination Awareness Drives
+,,Nutrition and Fitness Programs,Obesity Prevention Campaigns
+,,,Community Fitness Classes
+,,,Healthy Eating Education
+,,,School Nutrition Programs
+,,,Diabetes Prevention Workshops
+,,,Senior Fitness Programs
+,,,Workplace Wellness Initiatives
+,,,Heart Health Awareness
+,,,Personalized Diet Plans
+,,,Physical Activity Promotion
+,,Environmental Health Initiatives,Water Quality Monitoring
+,,,Air Pollution Control Programs
+,,,Waste Management Education
+,,,Food Safety Regulations
+,,,Vector Control (Mosquito Control)
+,,,Sanitation Improvement Projects
+,,,Noise Pollution Reduction
+,,,Lead Poisoning Prevention
+,,,Community Clean-Up Drives
+,,,Public Health Inspections
+,,Substance Abuse Programs,Alcohol Addiction Recovery
+,,,Drug Abuse Prevention
+,,,Tobacco Cessation Programs
+,,,Opioid Addiction Treatment
+,,,Support Groups for Addicts
+,,,Rehabilitation Centers
+,,,Community Awareness on Substance Abuse
+,,,Teen Substance Abuse Education
+,,,Prescription Drug Misuse Prevention
+,,,Harm Reduction Programs
+,,Injury Prevention Programs,Road Safety Campaigns
+,,,Workplace Injury Prevention
+,,,Child Safety Education
+,,,Fall Prevention for Seniors
+,,,Fire Safety Training
+,,,First Aid and CPR Training
+,,,Sports Injury Awareness
+,,,Water Safety Programs
+,,,Domestic Violence Prevention
+,,,Home Safety Assessments
+,,Sexual Health Programs,STD Prevention and Education
+,,,HIV Testing and Counseling
+,,,Contraception Access
+,,,Sexual Health Clinics
+,,,Teen Pregnancy Prevention
+,,,LGBTQ+ Health Services
+,,,Safe Sex Education
+,,,HPV Vaccination Programs
+,,,Sexual Health Screenings
+,,,Partner Communication Workshops
+,,Epidemic Preparedness,Pandemic Response Plans
+,,,Contact Tracing Programs
+,,,Quarantine Guidelines
+,,,Community Health Surveillance
+,,,Emergency Health Supplies
+,,,Public Health Alerts
+,,,Travel Restrictions
+,,,Health Worker Training for Outbreaks
+,,,Infection Control Measures
+,,,Vaccination Rollouts for Epidemics
